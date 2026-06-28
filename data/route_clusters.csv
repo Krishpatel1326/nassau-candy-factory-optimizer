@@ -1,0 +1,155 @@
+Region,Product Name,Ship Mode,Avg_Lead_Time,Avg_Sales,Avg_Profit,Avg_Margin,Total_Orders,Cluster,Cluster_Label
+Atlantic,Fizzy Lifting Drinks,First Class,1637.0,15.0,9.0,60.0,1,3,High Risk — Slow & Low Margin
+Atlantic,Fizzy Lifting Drinks,Standard Class,1274.0,18.75,11.25,60.0,1,0,Profitable but Moderate Speed
+Atlantic,Fun Dip,Standard Class,1275.0,6.0,2.4,40.0,1,0,Average Performance
+Atlantic,Hair Toffee,Standard Class,1639.0,22.5,17.5,77.78,1,3,High Risk — Slow & Low Margin
+Atlantic,Kazookles,First Class,1271.6,15.6,1.2,7.69,5,2,Optimal — Fast & Profitable
+Atlantic,Kazookles,Same Day,1269.0,9.75,0.75,7.69,2,2,Optimal — Fast & Profitable
+Atlantic,Kazookles,Second Class,1180.5,13.81,1.06,7.69,8,2,Optimal — Fast & Profitable
+Atlantic,Kazookles,Standard Class,1307.5,12.56,0.97,7.69,22,2,Average Performance
+Atlantic,Laffy Taffy,First Class,1271.0,1.99,1.24,62.31,1,0,Optimal — Fast & Profitable
+Atlantic,Laffy Taffy,Same Day,1635.0,7.96,4.96,62.31,1,3,High Risk — Slow & Low Margin
+Atlantic,Laffy Taffy,Standard Class,1457.75,4.48,2.79,62.31,4,0,High Risk — Slow & Low Margin
+Atlantic,Lickable Wallpaper,First Class,1515.11,77.78,38.89,50.0,9,1,High Risk — Slow & Low Margin
+Atlantic,Lickable Wallpaper,Same Day,1269.0,70.0,35.0,50.0,2,1,Optimal — Fast & Profitable
+Atlantic,Lickable Wallpaper,Second Class,1345.8,84.0,42.0,50.0,5,1,Average Performance
+Atlantic,Lickable Wallpaper,Standard Class,1351.11,80.0,40.0,50.0,19,1,Average Performance
+Atlantic,Nerds,Standard Class,1274.0,3.75,1.75,46.67,4,0,Average Performance
+Atlantic,SweeTARTS,Second Class,1640.0,7.5,3.5,46.67,1,3,High Risk — Slow & Low Margin
+Atlantic,SweeTARTS,Standard Class,1274.5,7.12,3.32,46.67,4,0,Average Performance
+Atlantic,Wonka Bar - Fudge Mallows,First Class,1338.5,12.62,8.41,66.67,109,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar - Fudge Mallows,Same Day,1368.86,12.27,8.18,66.67,22,0,High Risk — Slow & Low Margin
+Atlantic,Wonka Bar - Fudge Mallows,Second Class,1339.3,13.9,9.26,66.67,93,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar - Fudge Mallows,Standard Class,1306.9,13.24,8.83,66.67,324,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar - Milk Chocolate,First Class,1297.49,10.1,6.56,64.92,84,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar - Milk Chocolate,Same Day,1298.84,13.44,8.73,64.92,37,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar - Milk Chocolate,Second Class,1335.21,11.51,7.48,64.92,105,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar - Milk Chocolate,Standard Class,1306.08,12.2,7.92,64.92,413,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar - Nutty Crunch Surprise,First Class,1354.54,15.24,10.87,71.35,79,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar - Nutty Crunch Surprise,Same Day,1369.0,11.53,8.22,71.35,33,0,High Risk — Slow & Low Margin
+Atlantic,Wonka Bar - Nutty Crunch Surprise,Second Class,1328.91,13.61,9.71,71.35,91,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar - Nutty Crunch Surprise,Standard Class,1371.05,12.74,9.09,71.35,287,0,High Risk — Slow & Low Margin
+Atlantic,Wonka Bar - Triple Dazzle Caramel,First Class,1354.64,13.76,8.99,65.33,88,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar - Triple Dazzle Caramel,Same Day,1215.07,14.86,9.71,65.33,27,0,Optimal — Fast & Profitable
+Atlantic,Wonka Bar - Triple Dazzle Caramel,Second Class,1323.35,14.88,9.72,65.33,122,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar - Triple Dazzle Caramel,Standard Class,1324.28,13.69,8.95,65.33,321,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar -Scrumdiddlyumptious,First Class,1327.04,13.34,9.26,69.44,112,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar -Scrumdiddlyumptious,Same Day,1237.03,12.71,8.82,69.44,34,0,Optimal — Fast & Profitable
+Atlantic,Wonka Bar -Scrumdiddlyumptious,Second Class,1327.23,13.05,9.06,69.44,120,0,Profitable but Moderate Speed
+Atlantic,Wonka Bar -Scrumdiddlyumptious,Standard Class,1297.73,13.91,9.66,69.44,357,0,Profitable but Moderate Speed
+Atlantic,Wonka Gum,First Class,1226.0,5.94,3.09,52.0,8,0,Optimal — Fast & Profitable
+Atlantic,Wonka Gum,Same Day,1269.0,8.75,4.55,52.0,1,0,Optimal — Fast & Profitable
+Atlantic,Wonka Gum,Second Class,1516.0,3.75,1.95,52.0,3,3,High Risk — Slow & Low Margin
+Atlantic,Wonka Gum,Standard Class,1317.88,5.75,2.99,52.0,25,0,Average Performance
+Gulf,Everlasting Gobstopper,Standard Class,1273.0,40.0,32.0,80.0,1,0,Optimal — Fast & Profitable
+Gulf,Fizzy Lifting Drinks,Standard Class,909.0,15.0,9.0,60.0,1,0,Optimal — Fast & Profitable
+Gulf,Fun Dip,Second Class,1272.0,1.5,0.6,40.0,1,0,Optimal — Fast & Profitable
+Gulf,Hair Toffee,Same Day,1635.0,9.0,7.0,77.78,1,3,High Risk — Slow & Low Margin
+Gulf,Kazookles,First Class,1180.75,10.56,0.81,7.69,4,2,Optimal — Fast & Profitable
+Gulf,Kazookles,Same Day,1086.5,14.62,1.12,7.69,2,2,Optimal — Fast & Profitable
+Gulf,Kazookles,Second Class,1150.33,8.67,0.67,7.69,3,2,Optimal — Fast & Profitable
+Gulf,Kazookles,Standard Class,1355.33,17.33,1.33,7.69,9,2,Average Performance
+Gulf,Laffy Taffy,Standard Class,1092.0,10.94,6.82,62.31,2,0,Optimal — Fast & Profitable
+Gulf,Lickable Wallpaper,First Class,906.0,80.0,40.0,50.0,1,1,Optimal — Fast & Profitable
+Gulf,Lickable Wallpaper,Second Class,1394.33,60.0,30.0,50.0,3,1,High Risk — Slow & Low Margin
+Gulf,Lickable Wallpaper,Standard Class,1334.33,80.0,40.0,50.0,6,1,Average Performance
+Gulf,Wonka Bar - Fudge Mallows,First Class,1299.54,12.92,8.62,66.67,39,0,Profitable but Moderate Speed
+Gulf,Wonka Bar - Fudge Mallows,Same Day,1236.0,14.73,9.82,66.67,22,0,Optimal — Fast & Profitable
+Gulf,Wonka Bar - Fudge Mallows,Second Class,1367.09,13.03,8.69,66.67,58,0,High Risk — Slow & Low Margin
+Gulf,Wonka Bar - Fudge Mallows,Standard Class,1293.42,13.44,8.96,66.67,172,0,Profitable but Moderate Speed
+Gulf,Wonka Bar - Milk Chocolate,First Class,1309.29,10.53,6.84,64.92,58,0,Profitable but Moderate Speed
+Gulf,Wonka Bar - Milk Chocolate,Same Day,1171.8,14.3,9.28,64.92,15,0,Optimal — Fast & Profitable
+Gulf,Wonka Bar - Milk Chocolate,Second Class,1299.0,15.07,9.79,64.92,69,0,Profitable but Moderate Speed
+Gulf,Wonka Bar - Milk Chocolate,Standard Class,1289.71,13.31,8.64,64.92,191,0,Profitable but Moderate Speed
+Gulf,Wonka Bar - Nutty Crunch Surprise,First Class,1326.18,11.6,8.28,71.35,40,0,Profitable but Moderate Speed
+Gulf,Wonka Bar - Nutty Crunch Surprise,Same Day,1439.87,15.82,11.29,71.35,15,0,High Risk — Slow & Low Margin
+Gulf,Wonka Bar - Nutty Crunch Surprise,Second Class,1328.68,12.78,9.12,71.35,65,0,Profitable but Moderate Speed
+Gulf,Wonka Bar - Nutty Crunch Surprise,Standard Class,1309.57,12.87,9.18,71.35,176,0,Profitable but Moderate Speed
+Gulf,Wonka Bar - Triple Dazzle Caramel,First Class,1324.8,13.9,9.08,65.33,41,0,Profitable but Moderate Speed
+Gulf,Wonka Bar - Triple Dazzle Caramel,Same Day,1293.53,11.0,7.19,65.33,15,0,Profitable but Moderate Speed
+Gulf,Wonka Bar - Triple Dazzle Caramel,Second Class,1302.39,14.88,9.72,65.33,61,0,Profitable but Moderate Speed
+Gulf,Wonka Bar - Triple Dazzle Caramel,Standard Class,1339.41,13.82,9.03,65.33,213,0,Profitable but Moderate Speed
+Gulf,Wonka Bar -Scrumdiddlyumptious,First Class,1372.38,13.56,9.41,69.44,47,0,High Risk — Slow & Low Margin
+Gulf,Wonka Bar -Scrumdiddlyumptious,Same Day,1299.67,12.3,8.54,69.44,12,0,Profitable but Moderate Speed
+Gulf,Wonka Bar -Scrumdiddlyumptious,Second Class,1321.22,13.8,9.58,69.44,60,0,Profitable but Moderate Speed
+Gulf,Wonka Bar -Scrumdiddlyumptious,Standard Class,1299.15,14.23,9.88,69.44,191,0,Profitable but Moderate Speed
+Gulf,Wonka Gum,First Class,1180.75,7.19,3.74,52.0,4,0,Optimal — Fast & Profitable
+Gulf,Wonka Gum,Same Day,1635.0,5.0,2.6,52.0,1,3,High Risk — Slow & Low Margin
+Gulf,Wonka Gum,Second Class,1435.67,5.0,2.6,52.0,9,0,High Risk — Slow & Low Margin
+Gulf,Wonka Gum,Standard Class,1304.75,5.94,3.09,52.0,12,0,Average Performance
+Interior,Everlasting Gobstopper,Standard Class,1641.0,30.0,24.0,80.0,1,3,High Risk — Slow & Low Margin
+Interior,Fizzy Lifting Drinks,First Class,907.0,7.5,4.5,60.0,1,0,Optimal — Fast & Profitable
+Interior,Fizzy Lifting Drinks,Standard Class,1640.0,11.25,6.75,60.0,1,3,High Risk — Slow & Low Margin
+Interior,Fun Dip,Second Class,1271.0,4.5,1.8,40.0,1,0,Optimal — Fast & Profitable
+Interior,Kazookles,First Class,1272.0,11.38,0.88,7.69,2,2,Optimal — Fast & Profitable
+Interior,Kazookles,Second Class,1272.0,9.75,0.75,7.69,2,2,Optimal — Fast & Profitable
+Interior,Kazookles,Standard Class,1169.29,12.07,0.93,7.69,7,2,Optimal — Fast & Profitable
+Interior,Laffy Taffy,First Class,1272.0,1.99,1.24,62.31,1,0,Optimal — Fast & Profitable
+Interior,Lickable Wallpaper,First Class,1637.0,180.0,90.0,50.0,1,1,High Risk — Slow & Low Margin
+Interior,Lickable Wallpaper,Same Day,1635.0,80.0,40.0,50.0,1,1,High Risk — Slow & Low Margin
+Interior,Lickable Wallpaper,Second Class,1344.8,112.0,56.0,50.0,5,1,Average Performance
+Interior,Lickable Wallpaper,Standard Class,1228.25,75.0,37.5,50.0,8,1,Optimal — Fast & Profitable
+Interior,SweeTARTS,Second Class,1272.0,3.0,1.4,46.67,1,0,Optimal — Fast & Profitable
+Interior,SweeTARTS,Standard Class,1395.67,5.5,2.57,46.67,3,0,High Risk — Slow & Low Margin
+Interior,Wonka Bar - Fudge Mallows,First Class,1346.11,13.53,9.02,66.67,54,0,Profitable but Moderate Speed
+Interior,Wonka Bar - Fudge Mallows,Same Day,1391.08,11.85,7.9,66.67,24,0,High Risk — Slow & Low Margin
+Interior,Wonka Bar - Fudge Mallows,Second Class,1302.04,14.21,9.47,66.67,74,0,Profitable but Moderate Speed
+Interior,Wonka Bar - Fudge Mallows,Standard Class,1299.68,14.25,9.5,66.67,258,0,Profitable but Moderate Speed
+Interior,Wonka Bar - Milk Chocolate,First Class,1357.79,11.78,7.65,64.92,72,0,Profitable but Moderate Speed
+Interior,Wonka Bar - Milk Chocolate,Same Day,1342.4,10.14,6.58,64.92,25,0,Profitable but Moderate Speed
+Interior,Wonka Bar - Milk Chocolate,Second Class,1326.21,12.83,8.33,64.92,96,0,Profitable but Moderate Speed
+Interior,Wonka Bar - Milk Chocolate,Standard Class,1326.86,12.22,7.94,64.92,306,0,Profitable but Moderate Speed
+Interior,Wonka Bar - Nutty Crunch Surprise,First Class,1351.33,13.14,9.37,71.35,55,0,Profitable but Moderate Speed
+Interior,Wonka Bar - Nutty Crunch Surprise,Same Day,1430.2,10.61,7.57,71.35,25,0,High Risk — Slow & Low Margin
+Interior,Wonka Bar - Nutty Crunch Surprise,Second Class,1317.38,13.43,9.58,71.35,106,0,Profitable but Moderate Speed
+Interior,Wonka Bar - Nutty Crunch Surprise,Standard Class,1320.94,13.16,9.39,71.35,266,0,Profitable but Moderate Speed
+Interior,Wonka Bar - Triple Dazzle Caramel,First Class,1363.04,14.5,9.47,65.33,52,0,High Risk — Slow & Low Margin
+Interior,Wonka Bar - Triple Dazzle Caramel,Same Day,1399.89,11.92,7.79,65.33,28,0,High Risk — Slow & Low Margin
+Interior,Wonka Bar - Triple Dazzle Caramel,Second Class,1331.21,15.05,9.83,65.33,81,0,Profitable but Moderate Speed
+Interior,Wonka Bar - Triple Dazzle Caramel,Standard Class,1295.74,13.93,9.1,65.33,290,0,Profitable but Moderate Speed
+Interior,Wonka Bar -Scrumdiddlyumptious,First Class,1363.05,15.11,10.49,69.44,56,0,High Risk — Slow & Low Margin
+Interior,Wonka Bar -Scrumdiddlyumptious,Same Day,1415.4,13.68,9.5,69.44,15,0,High Risk — Slow & Low Margin
+Interior,Wonka Bar -Scrumdiddlyumptious,Second Class,1287.83,12.69,8.82,69.44,95,0,Profitable but Moderate Speed
+Interior,Wonka Bar -Scrumdiddlyumptious,Standard Class,1332.84,13.47,9.35,69.44,293,0,Profitable but Moderate Speed
+Interior,Wonka Gum,First Class,1271.67,5.28,2.74,52.0,9,0,Optimal — Fast & Profitable
+Interior,Wonka Gum,Same Day,1452.0,5.62,2.92,52.0,2,0,High Risk — Slow & Low Margin
+Interior,Wonka Gum,Second Class,1090.0,5.31,2.76,52.0,4,0,Optimal — Fast & Profitable
+Interior,Wonka Gum,Standard Class,1274.07,4.29,2.23,52.0,14,0,Average Performance
+Pacific,Everlasting Gobstopper,First Class,1270.0,60.0,48.0,80.0,1,1,Optimal — Fast & Profitable
+Pacific,Fizzy Lifting Drinks,Standard Class,1274.0,11.25,6.75,60.0,1,0,Profitable but Moderate Speed
+Pacific,Hair Toffee,First Class,1272.0,22.5,17.5,77.78,1,0,Optimal — Fast & Profitable
+Pacific,Hair Toffee,Standard Class,1275.0,22.5,17.5,77.78,1,0,Profitable but Moderate Speed
+Pacific,Kazookles,First Class,1418.0,9.75,0.75,7.69,5,2,High Risk — Slow & Low Margin
+Pacific,Kazookles,Same Day,1452.0,11.38,0.88,7.69,2,2,High Risk — Slow & Low Margin
+Pacific,Kazookles,Second Class,1409.0,12.19,0.94,7.69,8,2,High Risk — Slow & Low Margin
+Pacific,Kazookles,Standard Class,1201.2,11.48,0.88,7.69,15,2,Optimal — Fast & Profitable
+Pacific,Laffy Taffy,Standard Class,1638.0,1.99,1.24,62.31,1,3,High Risk — Slow & Low Margin
+Pacific,Lickable Wallpaper,First Class,1226.0,77.5,38.75,50.0,8,1,Optimal — Fast & Profitable
+Pacific,Lickable Wallpaper,Same Day,904.0,40.0,20.0,50.0,1,0,Optimal — Fast & Profitable
+Pacific,Lickable Wallpaper,Second Class,1515.5,100.0,50.0,50.0,6,1,High Risk — Slow & Low Margin
+Pacific,Lickable Wallpaper,Standard Class,1293.84,87.37,43.68,50.0,19,1,Average Performance
+Pacific,SweeTARTS,Second Class,1638.0,6.0,2.8,46.67,1,3,High Risk — Slow & Low Margin
+Pacific,Wonka Bar - Fudge Mallows,First Class,1345.47,13.09,8.72,66.67,74,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Fudge Mallows,Same Day,1281.5,13.56,9.04,66.67,30,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Fudge Mallows,Second Class,1329.82,14.28,9.52,66.67,121,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Fudge Mallows,Standard Class,1305.22,14.31,9.54,66.67,344,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Milk Chocolate,First Class,1352.74,12.31,7.99,64.92,99,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Milk Chocolate,Same Day,1304.81,11.43,7.42,64.92,31,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Milk Chocolate,Second Class,1344.05,13.42,8.71,64.92,133,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Milk Chocolate,Standard Class,1315.15,13.49,8.76,64.92,403,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Nutty Crunch Surprise,First Class,1304.01,11.65,8.31,71.35,112,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Nutty Crunch Surprise,Same Day,1354.67,11.75,8.38,71.35,30,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Nutty Crunch Surprise,Second Class,1311.55,11.9,8.49,71.35,93,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Nutty Crunch Surprise,Standard Class,1298.16,13.71,9.78,71.35,337,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Triple Dazzle Caramel,First Class,1347.53,14.45,9.44,65.33,96,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Triple Dazzle Caramel,Same Day,1407.49,15.42,10.07,65.33,45,0,High Risk — Slow & Low Margin
+Pacific,Wonka Bar - Triple Dazzle Caramel,Second Class,1346.67,14.02,9.16,65.33,123,0,Profitable but Moderate Speed
+Pacific,Wonka Bar - Triple Dazzle Caramel,Standard Class,1315.97,14.38,9.4,65.33,412,0,Profitable but Moderate Speed
+Pacific,Wonka Bar -Scrumdiddlyumptious,First Class,1361.81,14.15,9.82,69.44,113,0,High Risk — Slow & Low Margin
+Pacific,Wonka Bar -Scrumdiddlyumptious,Same Day,1354.26,11.72,8.14,69.44,43,0,Profitable but Moderate Speed
+Pacific,Wonka Bar -Scrumdiddlyumptious,Second Class,1287.86,12.2,8.47,69.44,144,0,Profitable but Moderate Speed
+Pacific,Wonka Bar -Scrumdiddlyumptious,Standard Class,1336.16,13.51,9.38,69.44,372,0,Profitable but Moderate Speed
+Pacific,Wonka Gum,First Class,1393.33,2.71,1.41,52.0,6,0,High Risk — Slow & Low Margin
+Pacific,Wonka Gum,Same Day,1269.67,5.83,3.03,52.0,3,0,Optimal — Fast & Profitable
+Pacific,Wonka Gum,Second Class,1363.62,3.91,2.03,52.0,8,0,High Risk — Slow & Low Margin
+Pacific,Wonka Gum,Standard Class,1241.0,2.84,1.48,52.0,11,0,Optimal — Fast & Profitable
